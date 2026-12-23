@@ -1,0 +1,25 @@
+server:
+  port: ${SERVER_PORT:8443}
+  ssl:
+    enabled: ${SSL_ENABLED:false}
+
+spring:
+  application:
+    name: ebms-v3-backend
+  datasource:
+    url: ${DB_URL:jdbc:h2:file:./data/ebms_v3;MODE=PostgreSQL;AUTO_SERVER=TRUE}
+    username: ${DB_USERNAME:sa}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+ebms:
+  jwt:
+    secret: ${EBMS_JWT_SECRET:dev-only-change-in-production-32-chars-minimum-key}
+    expiration-ms: 86400000
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

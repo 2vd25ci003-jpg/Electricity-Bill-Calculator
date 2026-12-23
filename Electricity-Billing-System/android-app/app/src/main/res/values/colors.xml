@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Graphite Luxe Design System (Zero Blue / Cyan) -->
+    <color name="graphite_main_bg">#17191E</color>
+    <color name="graphite_sidebar_bg">#202329</color>
+    <color name="graphite_card_bg">#282C34</color>
+    <color name="emerald_primary">#10B981</color>
+    <color name="gold_secondary">#D9A441</color>
+    <color name="ivory_highlight">#F5F1E8</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#A1A1AA</color>
+    <color name="border_graphite">#393D46</color>
+    <color name="success_green">#22C55E</color>
+    <color name="warning_amber">#F59E0B</color>
+    <color name="danger_coral">#EF6461</color>
+
+    <!-- Ivory Light Variant -->
+    <color name="ivory_bg">#F5F1E8</color>
+    <color name="ivory_card">#FFFFFF</color>
+    <color name="ivory_text">#17191E</color>
+</resources>

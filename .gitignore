@@ -1,0 +1,13 @@
+**/target/
+**/build/
+**/.gradle/
+**/.idea/
+**/out/
+*.class
+*.log
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+.DS_Store

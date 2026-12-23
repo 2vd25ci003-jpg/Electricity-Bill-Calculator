@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EbmsGraphiteLuxe" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/emerald_primary</item>
+        <item name="colorOnPrimary">@color/graphite_main_bg</item>
+        <item name="colorSecondary">@color/gold_secondary</item>
+        <item name="colorOnSecondary">@color/graphite_main_bg</item>
+        <item name="android:windowBackground">@color/graphite_main_bg</item>
+        <item name="colorSurface">@color/graphite_card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/graphite_sidebar_bg</item>
+        <item name="android:navigationBarColor">@color/graphite_sidebar_bg</item>
+    </style>
+</resources>
